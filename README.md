@@ -23,9 +23,6 @@ This project presents an interactive Power BI dashboard analyzing traffic accide
 * Majority of accidents fall under major and minor severity
 * Daily trend shows fluctuation with peak accident days
 
-## 📷 Dashboard Preview
-
-![Dashboard](screenshots/dashboard.png)
 
 ## 🚀 How to Use
 
